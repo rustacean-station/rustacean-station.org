@@ -1,7 +1,7 @@
 ---
 title: "Rust in Ubuntu with Jon Seager"
-date: 2026-11-27T10:00:00Z
-file: https://audio.rustacean-station.org/file/rustacean-station/2026-11-27-jon-seager.mp3
+date: 2026-12-01T08:15:00Z
+file: https://audio.rustacean-station.org/file/rustacean-station/2026-12-01-jon-seager.mp3
 duration: "34:12"
 length: "82074130"
 #reddit: (leave blank on initial publish, amend with link and uncomment this line after Reddit thread has been posted)
