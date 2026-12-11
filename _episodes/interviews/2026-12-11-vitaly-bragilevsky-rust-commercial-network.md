@@ -1,6 +1,6 @@
 ---
 title: "The Rust Commercial Network with Vitaly Bragilevsky"
-date: 2026-12-11T10:00:00Z
+date: 2026-12-11T08:38:00Z
 file: https://audio.rustacean-station.org/file/rustacean-station/2026-12-11-vitaly-bragilevsky.mp3
 duration: "43:17"
 length: "103895828"
