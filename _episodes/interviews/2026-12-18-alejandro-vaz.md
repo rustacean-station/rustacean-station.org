@@ -9,6 +9,8 @@ length: "74100227"
 
 Allen Wyma talks with [Alejandro Vaz](https://github.com/alejandro-vaz), the maintainer of [SmallVec](https://smallvec.rs/), about how inline storage can spare a heap allocation, why v2 required a rewrite, and what it takes to maintain a crate used throughout the Rust ecosystem. They discuss designing around invariants, handling panics in a collection, and funding a second maintainer.
 
+[Watch the episode on YouTube](https://youtu.be/tNt1HlnjSrk).
+
 ## Contributing to Rustacean Station
 
 Rustacean Station is a community project. Get in touch if you'd like to suggest an episode or offer your services as a host or audio editor.
