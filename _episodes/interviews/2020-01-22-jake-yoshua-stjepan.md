@@ -71,7 +71,7 @@ Intro Theme: [Aerocity](https://twitter.com/AerocityMusic)
 
 Audio Editing: [Zoran Zaric](https://twitter.com/zoranzaric)
 
-Hosting Infrastructure: [Jon Gjengset](https://twitter.com/jonhoo/)
+Hosting Infrastructure: [Jon Gjengset](https://thesquareplanet.com/)
 
 Show Notes: [Ben Striegel](https://twitter.com/bstrie/), [Zoran Zaric](https://twitter.com/zoranzaric)
 

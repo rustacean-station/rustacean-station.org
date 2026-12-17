@@ -42,7 +42,7 @@ Intro Theme: [Aerocity](https://twitter.com/AerocityMusic)
 
 Audio Editing: (fill me in with the editor's name + twitter handle)
 
-Hosting Infrastructure: [Jon Gjengset](https://twitter.com/jonhoo/)
+Hosting Infrastructure: [Jon Gjengset](https://thesquareplanet.com/)
 
 Show Notes: (fill me in with your name + twitter handle)
 

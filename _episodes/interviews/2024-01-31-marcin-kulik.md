@@ -38,7 +38,7 @@ Intro Theme: [Aerocity](https://twitter.com/AerocityMusic)
 
 Audio Editing: [Plangora](https://twitter.com/plangora)
 
-Hosting Infrastructure: [Jon Gjengset](https://twitter.com/jonhoo/)
+Hosting Infrastructure: [Jon Gjengset](https://thesquareplanet.com/)
 
 Show Notes: [Plangora](https://twitter.com/plangora)
 

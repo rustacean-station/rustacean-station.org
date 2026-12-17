@@ -48,7 +48,7 @@ Intro Theme: [Aerocity](https://twitter.com/AerocityMusic)
 
 Audio Editing: [Mainmatter](https://mainmatter.com/rust-consulting/)
 
-Hosting Infrastructure: [Jon Gjengset](https://twitter.com/jonhoo/)
+Hosting Infrastructure: [Jon Gjengset](https://thesquareplanet.com/)
 
 Show Notes: [Mainmatter](https://mainmatter.com/rust-consulting/)
 

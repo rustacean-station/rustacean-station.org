@@ -50,6 +50,6 @@ Intro Theme: [Aerocity](https://twitter.com/AerocityMusic)
 
 Audio Editing: [Eddy Petrisor](https://twitter.com/eddypetrisor)
 
-Hosting Infrastructure: [Jon Gjengset](https://twitter.com/jonhoo/)
+Hosting Infrastructure: [Jon Gjengset](https://thesquareplanet.com/)
 
 Show Notes: [Ben Striegel](https://twitter.com/bstrie)

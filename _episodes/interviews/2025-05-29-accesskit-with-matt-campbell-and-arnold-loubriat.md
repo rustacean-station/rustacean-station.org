@@ -69,7 +69,7 @@ Samples used in interruption:
   by: [musicvision31](https://freesound.org/people/musicvision31/)
   License: [Creative Commons 0](http://creativecommons.org/publicdomain/zero/1.0/)
 
-Hosting Infrastructure: [Jon Gjengset](https://twitter.com/jonhoo/)
+Hosting Infrastructure: [Jon Gjengset](https://thesquareplanet.com/)
 
 Show Notes: Luuk van der Duim
 
