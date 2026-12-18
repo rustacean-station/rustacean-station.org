@@ -1,6 +1,6 @@
 ---
 title: "SmallVec and Sustainable Rust Maintenance with Alejandro Vaz"
-date: 2026-12-18T10:00:00Z
+date: 2026-12-18T07:55:00Z
 file: https://audio.rustacean-station.org/file/rustacean-station/2026-12-18-alejandro-vaz.mp3
 duration: "30:52"
 length: "74100227"
