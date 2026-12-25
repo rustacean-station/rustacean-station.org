@@ -1,6 +1,6 @@
 ---
 title: "Auric and Rust Web Development with David Rauschenbach"
-date: 2026-12-25T07:55:00Z
+date: 2026-12-25T12:57:00Z
 file: https://audio.rustacean-station.org/file/rustacean-station/2026-12-25-david-rauschenbach.mp3
 duration: "53:17"
 length: "127895932"
